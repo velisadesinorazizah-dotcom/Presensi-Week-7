@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    background-color: #4179f0;
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    background: rgb(95, 162, 239);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.hasil {
+    margin-top: 20px;
+    background: #e7f3ff;
+    padding: 15px;
+    border-radius: 8px;
+}
